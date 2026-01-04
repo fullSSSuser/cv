@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vu Ngoc - CV</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      line-height: 1.4;
+      color: #000;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      font-weight: 400; /* Base weight */
+    }
+    
+    /* Grid Layout with subtle dividing line */
+    .cv-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 30px;
+      position: relative;
+    }
+    
+    .cv-grid::after {
+      content: "";
+      position: absolute;
+      left: calc(33% - 10px);
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background-color: #eee;
+    }
+    
+    .header {
+      grid-column: 1 / -1;
+      border-bottom: 2px solid #000;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+    }
+    
+    h1 {
+      font-size: 28px;
+      margin: 0;
+      font-weight: 600; /* Semi-bold only for name */
+    }
+    
+    h2 {
+      font-size: 18px;
+      font-weight: 400; /* Normal weight for subtitle */
+      margin: 5px 0 0;
+    }
+    
+    .section {
+      margin-bottom: 20px;
+    }
+    
+    .section-title {
+      font-size: 18px;
+      font-weight: 600; /* Semi-bold for section titles */
+      margin-bottom: 10px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 3px;
+    }
+    
+    .contact-info {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+    
+    .contact-item strong {
+      display: block;
+      margin-bottom: 3px;
+      font-weight: 500; /* Medium for labels */
+    }
+    
+    .skills {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    
+    .skill-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .skill-name {
+      min-width: 90px;
+      font-weight: 500; /* Medium for skill names */
+    }
+    
+    .skill-bars {
+      display: flex;
+      gap: 2px;
+      align-items: center;
+    }
+    
+    .skill-bar {
+      font-weight: 700; /* Bold for active bars */
+      font-size: 18px;
+      color: #000;
+      line-height: 1;
+    }
+    
+    .skill-bar.inactive {
+      color: #ddd;
+      font-weight: 400; /* Normal for inactive bars */
+    }
+    
+    .certifications {
+      display: grid;
+      gap: 8px;
+    }
+    
+    .certification a {
+      color: #0066cc;
+      text-decoration: underline;
+      font-style: italic;
+      font-weight: 500; /* Medium for links */
+    }
+    
+    .experience-item, .education-item {
+      margin-bottom: 15px;
+    }
+    
+    .position {
+      font-weight: 600; /* Semi-bold for position titles */
+    }
+    
+    .company {
+      font-style: italic;
+      font-weight: 400; /* Normal for company names */
+    }
+    
+    .date {
+      color: #555;
+      font-size: 14px;
+      font-weight: 400; /* Normal for dates */
+    }
+    
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    
+    li {
+      margin-bottom: 5px;
+      font-weight: 400; /* Normal for list items */
+    }
+    
+    /* Right column specific styling */
+    .main-content {
+      display: grid;
+      gap: 20px;
+    }
+    
+    p {
+      font-weight: 400; /* Normal for paragraphs */
+    }
+    
+    /* Portfolio link styling */
+    .portfolio-link {
+      display: inline-block;
+      margin-top: 8px;
+      color: #0066cc;
+      text-decoration: underline;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    
+    .portfolio-link:hover {
+      color: #004499;
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-grid">
+    <div class="header">
+      <h1>VU</h1>
+<h1>NGOC NGOC</h1>
+      <h2>Software Development Intern</h2>
+    </div>
+    
+    <!-- Left Column -->
+    <div class="left-column">
+      <div class="section">
+        <div class="section-title">DETAILS</div>
+        <div class="contact-info">
+          
+            <strong>PHONE</strong>
+            +84 867 628 902
+          
+          
+            <strong>EMAIL</strong>
+            ngocvnhe171623@fpt.edu.vn
+          
+        </div>
+      </div>
+      
+      <div class="section">
+        <div class="section-title">SKILLS</div>
+        <div class="skills">
+          <div class="skill-item">
+            <div class="skill-name">Git/GitHub</div>
+            <div class="skill-bars">
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar inactive">―</span>
+              <span class="skill-bar inactive">―</span>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name">Java</div>
+            <div class="skill-bars">
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar inactive">―</span>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name">SQL/SQL server</div>
+            <div class="skill-bars">
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar inactive">―</span>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name">.NET</div>
+            <div class="skill-bars">
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar inactive">―</span>
+              <span class="skill-bar inactive">―</span>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name">English</div>
+            <div class="skill-bars">
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+              <span class="skill-bar">―</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="section">
+        <div class="section-title">HOBBIES/INTERESTS</div>
+        <ul>
+          <li>Improving physique</li>
+          <li>Science</li>
+          <li>Meditating</li>
+          <li>Designing</li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Right Column -->
+    <div class="main-content">
+      <div class="section">
+        <div class="section-title">SUMMARY</div>
+        <p>Motivated student with a background in software development. Eager to apply skills as an intern and grow within an open environment.</p>
+        <p>In possession of great English competency, hence can read and further research as required.</p>
+        <p>Experienced in leading and working in group for being able to understand and communicate efficiently.</p>
+      </div>
+      
+      <div class="section">
+        <div class="section-title">EXPERIENCE</div>
+        <div class="experience-item">
+          <div class="position">Web App Development PM</div>
+          <div class="company">FPT University Hanoi Campus</div>
+          <div class="date">Apr 2024 - Aug 2024</div>
+          <ul>
+            <li>Led full project lifecycle from planning to delivery</li>
+            <li>Coordinated team of developers using Agile methods</li>
+            <li>Contributed hands-on to coding and problem-solving</li>
+          </ul>
+          <a href="https://fullsssuser.github.io/portfolioForQuiz/" class="portfolio-link" target="_blank">View Portfolio →</a>
+        </div>
+      </div>
+      
+      <div class="section">
+        <div class="section-title">EDUCATION</div>
+        <div class="education-item">
+          <div class="position">Bachelor of Software Engineering</div>
+          <div class="company">FPT University, Hanoi Campus</div>
+          <div class="date">2021 - 2026 (In progress)</div>
+        </div>
+      </div>
+      
+      <div class="section">
+        <div class="section-title">CERTIFICATIONS</div>
+        <div class="certifications">
+          <div class="certification">
+            <a href="https://coursera.org/share/e56acd19c054682cd33cc1b52e2b2d70" target="_blank">Software Development Lifecycle</a>
+          </div>
+          <div class="certification">
+            <a href="https://coursera.org/share/3bf1bca8476ff8b20d2abaa3e2bc679c" target="_blank">Computer Communications</a>
+          </div>
+          <div class="certification">
+            <a href="https://coursera.org/share/939672600977b633f044389a951dd68d" target="_blank">Web Design</a>
+          </div>
+          <div class="certification">
+            <a href="https://coursera.org/share/069f53180d2f98018ac0df3d8d264fa8" target="_blank">Certified Ethical Emerging Technologist</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
